@@ -16,6 +16,11 @@
         margin-bottom: 0px;
     }
 
+    header .sc-carousel .row {
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
     header .sc-carousel .sc-carousel-item .part2 {
         align-items: end;
     }
@@ -126,6 +131,10 @@
 
     nav.navbar .navbar-brand {
         width: 12%;
+    }
+
+    header .sc-carousel .row {
+        flex-direction: row;
     }
 
     header .sc-carousel .sc-carousel-item .part1,
